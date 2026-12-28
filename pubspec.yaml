@@ -1,0 +1,17 @@
+name: atrium_isolates
+description: Keep a pool of Dart isolates alive and send jobs or persistent instances to them.
+version: 1.0.0
+repository: https://github.com/Jewelch/atrium_isolates
+homepage: https://github.com/Jewelch/atrium_isolates
+issue_tracker: https://github.com/Jewelch/atrium_isolates/issues
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  meta: ^1.19.0
+
+dev_dependencies:
+  coverage: ^1.16.2
+  lints: ^6.1.0
+  test: ^1.34.0
